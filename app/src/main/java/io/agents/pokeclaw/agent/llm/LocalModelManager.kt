@@ -74,7 +74,7 @@ object LocalModelManager {
         ModelInfo(
             id = "gemma4-e2b",
             displayName = "Gemma 4 E2B — 2.6GB",
-            url = "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm",
+            url = "https://hf-mirror.com/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm",
             fileName = "gemma-4-E2B-it.litertlm",
             sizeBytes = 2_580_000_000L,
             minRamGb = 8
@@ -82,7 +82,7 @@ object LocalModelManager {
         ModelInfo(
             id = "gemma4-e4b",
             displayName = "Gemma 4 E4B — 3.6GB",
-            url = "https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm/resolve/main/gemma-4-E4B-it.litertlm",
+            url = "https://hf-mirror.com/litert-community/gemma-4-E4B-it-litert-lm/resolve/main/gemma-4-E4B-it.litertlm",
             fileName = "gemma-4-E4B-it.litertlm",
             sizeBytes = 3_650_000_000L,
             minRamGb = 10
